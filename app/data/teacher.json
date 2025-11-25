@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Azizbek",
+    "country": "Uzbekistan"
+  },
+  {
+    "id": 3,
+    "name": "Azizbek",
+    "country": "Uzbekistan"
+  },
+  {
+    "name": "Sirojiddin",
+    "country": "Uzbekistan",
+    "id": 4
+  }
+]
